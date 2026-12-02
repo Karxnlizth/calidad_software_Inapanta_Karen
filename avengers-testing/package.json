@@ -4,7 +4,8 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "test": "jest"
+    "test": "jest",
+    "saludo": "echo \"Error: Hello World Avengers desde script saludo\" && exit 1"
   },
   "keywords": [],
   "author": "",

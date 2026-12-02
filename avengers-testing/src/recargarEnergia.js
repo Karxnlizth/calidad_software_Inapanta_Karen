@@ -1,9 +1,8 @@
 function recargarEnergia(
-    energiaActual, 
-    recargada) {
-        const energiaTotal =
-            energiaActual + recargada;
-        return energiaTotal;
+    energiaActual,
+    recarga){
+        const energiaTotal = 
+        energiaActual+ recarga;
+        return energiaTotal
     }
-
-    module.exports = { recargarEnergia };
+module.exports = { recargarEnergia};
