@@ -1,5 +1,4 @@
-const { generarReportePistaAeropuerto } =
-    require('../../../src/matchers/toEqual/generarReporteEscudo_mp_Inapanta_Karen');
+const { generarReportePistaAeropuerto } = require('../../../../src/matchers/01_igualdad/toEqual/generarReporteEscudo_mp_Inapanta_Karen');
 describe('Generación de reporte de pista en aeropuerto', () => {
 
     test('Calculo el impacto absorbido y restante en aterrizaje', () => {

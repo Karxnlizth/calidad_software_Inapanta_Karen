@@ -1,5 +1,4 @@
-const {calcularAutonomiaVueloAeropuerto}=
-    require('../../../src/matchers/toBe/calcularAutonomiavuelo_mp_Inapanta_Karen');
+const { calcularAutonomiaVueloAeropuerto } = require('../../../../src/matchers/01_igualdad/toBe/calcularAutonomiavuelo_mp_Inapanta_Karen');
 describe('Autonomia de vuelo avion aeropuerto',()=>{
 
     test('Calculo dlos minutos de vuelo en ruta aerea',() => {

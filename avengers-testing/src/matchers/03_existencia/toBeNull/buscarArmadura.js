@@ -1,8 +1,8 @@
-function buscarArmadura(
-  armaduras, modelos) {
-    const armaduras= armaduras.find(elemento=>elemento.modelo===modelo)
-
-  return armadura || null;
+function buscarArmadura(armaduras, modelo) {
+  const armaduraEncontrada = armaduras.find((elemento) => elemento.modelo === modelo);
+  return armaduraEncontrada || null;
 }
 
-module.exports = {buscarArmadura};
+module.exports = {
+  buscarArmadura,
+};

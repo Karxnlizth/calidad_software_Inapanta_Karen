@@ -1,5 +1,5 @@
 const { autorizarCapitanAmerica } =
-  require('../../../src/matchers/02_booleanos/toBeFalsy');
+  require('../../../../src/matchers/02_booleanos/toBeFalsy/autorizarCapitanAmerica');
     describe('Autorización de misión de Capitan América', () => {
 
   test('Esperar Negativa de Autorización Capitan América', () => {

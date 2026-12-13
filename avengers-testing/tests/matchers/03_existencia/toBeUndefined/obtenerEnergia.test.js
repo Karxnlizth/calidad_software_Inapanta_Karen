@@ -1,5 +1,5 @@
 const { obtenerEnergia } =
-  require('../../../src/matchers/03_existencia/toBeUndefined/obtenerEnergia');
+  require('../../../../src/matchers/03_existencia/toBeUndefined/obtenerEnergia');
 describe('Prueba de Buscar Heroe', () => {
 
   test('Buscar y mostrar energia undefined', () => {
